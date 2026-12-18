@@ -149,21 +149,19 @@ However, the SVM performed worse with the combined representation, demonstrating
 **4. Topological information may be complementary rather than universally superior.**
 
 The results suggest that the contribution of persistent-homology features depends on the classifier and the way topological information is represented.
-
 ## Research Visualizations
 
-The following figures are extracted from the research report and illustrate the comparative experimental results.
+### Figure 3.19: Mean Cross-Validated AUC Comparison
 
-### Figure 3.19 — Mean Cross-Validated AUC
+This figure compares the classification performance of Logistic Regression, Support Vector Machine (SVM), and Random Forest across classical, topological, and combined feature representations.
 
-![Figure 3.19: Mean cross-validated AUC by classifier under the three feature conditions](./assets/breast-cancer-tda-figure-3-19-auc.png)
+![Figure 3.19 - AUC Comparison](./assets/breast-cancer-tda-figure-3-19-auc.png)
 
-This visualization compares the ROC-AUC performance of the classical, topological, and combined representations across all three classifiers.
+### Figure 3.20: Mean Cross-Validated F1-Score Comparison
 
-### Figure 3.20 — Mean Cross-Validated F1-Score
+This figure presents the F1-score comparison across the three feature representations, highlighting the effect of integrating topological features with classical machine learning.
 
-![Figure 3.20: Mean cross-validated F1 score by classifier under the three feature conditions](./assets/breast-cancer-tda-figure-3-20-f1.png)
-
+![Figure 3.20 - F1-Score Comparison](./assets/breast-cancer-tda-figure-3-20-f1.png)
 This visualization examines classification performance at the default decision threshold and highlights the differences between feature representations.
 
 ## Technology Stack
