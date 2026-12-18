@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/breast-cancer-tda-figure-3-19-auc.png" width="48%" />
+<img src="assets/breast-cancer-tda-figure-3-20-f1.png" width="48%" />
+
+</div>
 # TDA-ML-app.-for-breast-cancer-classification
 
 # An Integrated Topological and Machine Learning Approach for Breast Cancer Classification
